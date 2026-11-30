@@ -1,12 +1,12 @@
 {
-  "version": "1.9.0",
-  "tag": "1.9.0",
+  "version": "1.10.0",
+  "tag": "1.10.0",
   "pageUrl": "https://unarbre.github.io/storoff.github.io/",
   "downloads": {
-    "windows": "https://github.com/Unarbre/storoff.github.io/releases/download/1.9.0/Storoff-Setup-1.9.0.exe",
-    "mac-arm": "https://github.com/Unarbre/storoff.github.io/releases/download/1.9.0/Storoff-1.9.0-arm64.dmg",
-    "mac-intel": "https://github.com/Unarbre/storoff.github.io/releases/download/1.9.0/Storoff-1.9.0-x64.dmg",
-    "linux": "https://github.com/Unarbre/storoff.github.io/releases/download/1.9.0/Storoff-1.9.0.AppImage"
+    "windows": "https://github.com/Unarbre/storoff.github.io/releases/download/1.10.0/Storoff-Setup-1.10.0.exe",
+    "mac-arm": "https://github.com/Unarbre/storoff.github.io/releases/download/1.10.0/Storoff-1.10.0-arm64.dmg",
+    "mac-intel": "https://github.com/Unarbre/storoff.github.io/releases/download/1.10.0/Storoff-1.10.0-x64.dmg",
+    "linux": "https://github.com/Unarbre/storoff.github.io/releases/download/1.10.0/Storoff-1.10.0.AppImage"
   },
-  "publishedAt": "2026-11-27T12:27:29.034Z"
+  "publishedAt": "2026-11-30T15:34:46.920Z"
 }
